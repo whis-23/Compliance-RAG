@@ -1,0 +1,92 @@
+[
+    {
+        "id": "R001",
+        "category": "Data Protection & Encryption",
+        "rule": "All sensitive employee and customer data must be encrypted using AES-256 encryption standards both at rest and in transit, with regular encryption key rotation.",
+        "severity": "Critical"
+    },
+    {
+        "id": "R002",
+        "category": "Identity & Access Management",
+        "rule": "Multi-Factor Authentication (MFA) is mandatory for all remote access, privileged accounts, and administrative access to company systems and networks.",
+        "severity": "Critical"
+    },
+    {
+        "id": "R003",
+        "category": "Identity & Access Management",
+        "rule": "Passwords must be at least 14 characters long, containing uppercase, lowercase, numbers, and special characters, with password expiration every 60 days and no password reuse.",
+        "severity": "High"
+    },
+    {
+        "id": "R004",
+        "category": "Acceptable Use Policy",
+        "rule": "Company devices and network resources must not be used for illegal activities, gambling, accessing explicit content, cryptocurrency mining, or any unauthorized commercial activities.",
+        "severity": "Critical"
+    },
+    {
+        "id": "R005",
+        "category": "Remote Work & Network Security",
+        "rule": "Employees working remotely must use the company-provided VPN with split-tunneling disabled for all business-related internet traffic and cloud service access.",
+        "severity": "High"
+    },
+    {
+        "id": "R006",
+        "category": "Security Incident Management",
+        "rule": "All security incidents, data breaches, or suspected compromises must be immediately reported to the IT Security Team within 1 hour of discovery with detailed documentation.",
+        "severity": "Critical"
+    },
+    {
+        "id": "R007",
+        "category": "Software & Application Security",
+        "rule": "Employees are prohibited from installing unauthorized software, browser extensions, or mobile applications on company devices without explicit IT approval and security review.",
+        "severity": "High"
+    },
+    {
+        "id": "R008",
+        "category": "Data Governance & Retention",
+        "rule": "Customer data must be retained according to legal requirements (minimum 7 years for financial records, 5 years for general customer data) and securely destroyed using certified data wiping methods.",
+        "severity": "High"
+    },
+    {
+        "id": "R009",
+        "category": "Physical & Facility Security",
+        "rule": "ID badges must be worn and visible at all times while on company premises, with immediate reporting of lost or stolen badges to security personnel.",
+        "severity": "Medium"
+    },
+    {
+        "id": "R010",
+        "category": "Information Security & Confidentiality",
+        "rule": "Employees must not post confidential company information, trade secrets, intellectual property, or internal communications on any social media platforms or public forums.",
+        "severity": "Critical"
+    },
+    {
+        "id": "R011",
+        "category": "Email & Communication Security",
+        "rule": "Automatic forwarding of company email to external personal email accounts is prohibited, and all external email communications must use company-approved encryption methods.",
+        "severity": "High"
+    },
+    {
+        "id": "R012",
+        "category": "Physical & Facility Security",
+        "rule": "Sensitive documents, portable storage media, and company assets must be locked away in secured cabinets or drawers when the workspace is unattended for more than 15 minutes.",
+        "severity": "Medium"
+    },
+    {
+        "id": "R013",
+        "category": "Third-Party Risk Management",
+        "rule": "All third-party vendors with access to company data or systems must sign a comprehensive Non-Disclosure Agreement (NDA) and undergo annual security assessments.",
+        "severity": "Critical"
+    },
+    {
+        "id": "R014",
+        "category": "Security Awareness & Training",
+        "rule": "All employees must complete annual cybersecurity awareness training and quarterly phishing simulations with minimum 80% pass rate.",
+        "severity": "High"
+    },
+    {
+        "id": "R015",
+        "category": "Mobile Device Management",
+        "rule": "Personal mobile devices used for work purposes must have biometric screen locks, be enrolled in the MDM solution, and allow remote wipe capabilities.",
+        "severity": "High"
+    }
+]
